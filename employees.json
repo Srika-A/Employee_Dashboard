@@ -1,0 +1,52 @@
+[
+    {
+        "id": "EMP001",
+        "name": "Arun",
+        "role": "Software engineer"
+    },
+    {
+        "id": "EMP002",
+        "name": "Aliya",
+        "role": "Software engineer"
+    },
+    {
+        "id": "EMP003",
+        "name": "Ajay",
+        "role": "Software engineer"
+    },
+    {
+        "id": "EMP004",
+        "name": "Bala",
+        "role": "Software engineer"
+    },
+    {
+        "id": "EMP005",
+        "name": "Anu",
+        "role": "Software engineer"
+    },
+    {
+        "id": "EMP006",
+        "name": "Kavin",
+        "role": "Frontend developer"
+    },
+    {
+        "id": "EMP007",
+        "name": "Priya",
+        "role": "Backend developer"
+    },
+    {
+        "id": "EMP008",
+        "name": "Rahul",
+        "role": "QA engineer"
+    },
+    {
+        "id": "EMP009",
+        "name": "Divya",
+        "role": "UI/UX designer"
+    },
+    {
+        "id": "EMP010",
+        "name": "Vijay",
+        "role": "DevOps engineer"
+    }
+]
