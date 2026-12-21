@@ -4,33 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Employee Directory</title>
-    <link rel="stylesheet"   href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <header>
-    <h1>Employee directory</h1>
-     <nav>
-    <a href="index.html">Home</a>
-    <a href="#employee">Employee Directory</a>
-   </nav>
+
+<body class="page">
+
+    <header class="site-header">
+        <h1 class="site-title">Employee directory</h1>
+
+        <nav class="site-nav">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="#employee">Employee Directory</a>
+        </nav>
     </header>
 
-  
-   <main>
-    
-    <section id="employee">
-        <h2 >Employee Details</h2>
-        <label for="searchemployee">Search Employee</label>
-        <input type="search" placeholder="Enter employee name" id="searchemployee">
-        <div class="employee-container">
-    
-    </div>
-    <p id="noresult" hidden>No Employee found</p>
-    </section>
-   </main>
-   <footer>
-    <p>&copy; 2026 Neurealm. All rights reserved.</p>
-   </footer>
-   <script src="script.js"></script>
+    <main class="main-content">
+
+        <section id="employee" class="employee-section">
+
+            <h2 class="section-title">Employee Details</h2>
+
+            <label class="search-label" for="searchemployee">
+                Search Employee
+            </label>
+
+            <input
+                class="search-input"
+                type="search"
+                placeholder="Enter employee name"
+                id="searchemployee"
+            >
+
+            <div class="employee-container"></div>
+
+            <p id="noresult" class="no-result" hidden>
+                No Employee found
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p class="footer-text">
+            &copy; 2026 Neurealm. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

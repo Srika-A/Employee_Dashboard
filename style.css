@@ -1,45 +1,60 @@
-body{
+.page {
     background-color: rgb(245, 238, 238);
     margin: 0;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
-main{
-    flex:1
+
+
+
+.main-content {
+    flex: 1;
 }
-header{
+
+
+
+.site-header {
     background-color: #1e293b;
     padding: 15px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     color: white;
-    
-   
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
-header h1{
+
+.site-title {
     margin: 0;
     font-size: 24px;
 }
-nav{
-    display: flex;
-    gap:25px;
-    align-items: center;
-    
-}
-nav a{
-    color: white;
-font-size: 16px;
-text-decoration: none;
-padding: 10px;
 
+
+
+.site-nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
 }
-nav a:hover{
+
+.nav-link {
+    color: white;
+    font-size: 16px;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.nav-link:hover {
     background-color: #334155;
     border-radius: 5px;
 }
-article{
+
+
+
+.employee-card {
     background-color: white;
     width: auto;
     padding: 20px;
@@ -48,44 +63,57 @@ article{
     border-radius: 10px;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
     box-sizing: border-box;
-
 }
-.employee-container{
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
 
+.employee-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
     padding: 20px;
 }
-section h2{
-    margin-left: 20px;
-    
-}
-section label{margin-left: 20px;;}
-#noresult{
+
+
+
+.section-title {
     margin-left: 20px;
 }
-@media (max-width:600px){
-    header{
-        flex-direction: column;
-        gap:15px;
-    }
-    nav{
-        justify-content: center;
-        flex-wrap: wrap;
 
-    }
-    header h1{
-        font-size: 20px;
-    }
+.search-label {
+    margin-left: 20px;
 }
 
-footer{
+.no-result {
+    margin-left: 20px;
+}
+
+
+
+.site-footer {
     background-color: #1e293b;
     color: white;
     text-align: center;
     padding: 15px;
 }
-footer p{
+
+.footer-text {
     margin: 0;
+}
+
+
+
+@media (max-width: 600px) {
+
+    .site-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .site-nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .site-title {
+        font-size: 20px;
+    }
 }

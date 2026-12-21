@@ -3,45 +3,50 @@ const container=document.querySelector(".employee-container ");
 const noresult = document.getElementById("noresult");
 let employees = [];
 
-async function loadEmployees(){
-    try{
-        const response = await fetch("employees.json");
+async function loadEmployees() {
+    try {
+        const response = await fetch(
+            "https://jsonplaceholder.typicode.com/users"
+        );
 
-        if(!response.ok){
-            throw new Error("Failed to load employees");
-
+        if (!response.ok) {
+            throw new Error("Failed to fetch users");
         }
+
         employees = await response.json();
+
         displayEmployees(employees);
-    }
-    catch(error){
-        console.error("Error:",error);
-        container.textContent="Unable to load employees";
+
+    } catch (error) {
+        console.error("Error:", error);
+        container.textContent = "Unable to load employees";
     }
 }
 
+function displayEmployees(employeeList) {
 
-function displayEmployees(employeeList){
-    container.innerHTML="";
-   employeeList.forEach((employee) => {
+    container.innerHTML = "";
 
-    const card = document.createElement("article");
+    employeeList.forEach((employee) => {
 
-    const name = document.createElement("h3");
-    name.textContent = employee.name;
+        const card = document.createElement("article");
+        card.classList.add("employee-card");
 
-    const id = document.createElement("p");
-    id.textContent = `Employee_no: ${employee.id}`;
+        const name = document.createElement("h3");
+        name.textContent = employee.name;
 
-    const role = document.createElement("p");
-    role.textContent = `Role: ${employee.role}`;
+        const id = document.createElement("p");
+        id.textContent = `Employee ID: ${employee.id}`;
 
-    card.append(name, id, role);
+        const email = document.createElement("p");
+        email.textContent = `Email: ${employee.email}`;
 
-    container.appendChild(card);
-});
+        card.append(name, id, email);
 
-    noresult.hidden=employeeList.length > 0;
+        container.appendChild(card);
+    });
+
+    noresult.hidden = employeeList.length > 0;
 }
 
 
