@@ -26,3 +26,6 @@ export function sortByField<T, K extends keyof T>(
         return String(valueA).localeCompare(String(valueB));
     });
 }
+export function shouldHideNoResults(resultCount: number): boolean {
+    return resultCount > 0;
+}

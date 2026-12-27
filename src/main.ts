@@ -1,6 +1,6 @@
 import type { Employee } from "./types";
 import { fetchEmployees } from "./data";
-import { filterByField } from "./utils";
+import { filterByField, shouldHideNoResults } from "./utils";
 const searchinput=document.getElementById("searchemployee");
 if(!(searchinput instanceof HTMLInputElement))
 {
@@ -55,7 +55,7 @@ function displayEmployees(employeeList: Employee[]): void {
         container.appendChild(card);
     });
 
-    noresult.hidden = employeeList.length > 0;
+    noresult.hidden = shouldHideNoResults(employeeList.length);
 }
 
 searchinput.addEventListener("input", function () {

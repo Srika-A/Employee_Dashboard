@@ -1,4 +1,4 @@
-import { filterByField, sortByField } from "./src/utils";
+import { filterByField, sortByField, shouldHideNoResults } from "./src/utils";
 interface Employee {
     id: number;
     name: string;
@@ -64,4 +64,11 @@ test("should ignore extra spaces in search input", () => {
     expect(result).toEqual([
         { id: 1, name: "Arun", email: "arun@gmail.com" }
     ]);
+});
+test("should show no-results message when no employees match", () => {
+    expect(shouldHideNoResults(0)).toBe(false);
+});
+
+test("should hide no-results message when employees exist", () => {
+    expect(shouldHideNoResults(3)).toBe(true);
 });
