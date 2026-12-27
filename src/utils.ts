@@ -1,0 +1,20 @@
+ export function filterByField<T ,K extends keyof T>(items:T[], field:K,searchtext:string): T[] {
+    return items.filter((item) => {
+        return String(item[field]).toLowerCase().includes(searchtext.toLowerCase());
+    });
+}
+export function sortByField<T, K extends keyof T>(
+    items: T[],
+    field: K
+): T[] {
+    return [...items].sort((a, b) => {
+        const valueA = a[field];
+        const valueB = b[field];
+
+        if (typeof valueA === "number" && typeof valueB === "number") {
+            return valueA - valueB;
+        }
+
+        return String(valueA).localeCompare(String(valueB));
+    });
+}
