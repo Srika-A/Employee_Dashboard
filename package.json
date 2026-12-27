@@ -1,0 +1,31 @@
+{
+  "name": "employee-directory",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Srika-A/Employee_Dashboard.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Srika-A/Employee_Dashboard/issues"
+  },
+  "homepage": "https://github.com/Srika-A/Employee_Dashboard#readme",
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.16",
+    "typescript": "5.9",
+    "vite": "^8.4.6"
+  }
+}
