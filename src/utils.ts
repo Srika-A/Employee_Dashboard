@@ -1,6 +1,14 @@
- export function filterByField<T ,K extends keyof T>(items:T[], field:K,searchtext:string): T[] {
+ export function filterByField<T, K extends keyof T>(
+    items: T[],
+    field: K,
+    searchtext: string
+): T[] {
+    const normalizedSearch = searchtext.toLowerCase().trim();
+
     return items.filter((item) => {
-        return String(item[field]).toLowerCase().includes(searchtext.toLowerCase());
+        return String(item[field])
+            .toLowerCase()
+            .includes(normalizedSearch);
     });
 }
 export function sortByField<T, K extends keyof T>(

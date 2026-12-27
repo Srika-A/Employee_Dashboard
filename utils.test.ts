@@ -58,3 +58,10 @@ test("should not modify the original employee array", () => {
 
     expect(employees).toEqual(original);
 });
+test("should ignore extra spaces in search input", () => {
+    const result = filterByField(employees, "name", "   Arun   ");
+
+    expect(result).toEqual([
+        { id: 1, name: "Arun", email: "arun@gmail.com" }
+    ]);
+});

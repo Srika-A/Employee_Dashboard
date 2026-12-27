@@ -60,8 +60,7 @@ function displayEmployees(employeeList: Employee[]): void {
 
 searchinput.addEventListener("input", function () {
 
-    const searchtext = searchinput.value.toLowerCase().trim();
-
+    const searchtext = searchinput.value;
     const filteredEmployees = filterByField(
         employees,
         "name",
